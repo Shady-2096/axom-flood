@@ -2304,3 +2304,5 @@
 {"gauge_id": "cwc_dharamtul_034_ubddib", "level_m": 49.26, "observed_at": "2026-11-27T13:00:00+05:30", "schema_version": 1, "source": "CWC FFS", "source_revision": "e381fc8e3cf97ae79d173a5cdc403dd383c150c79ec1bc6d30962b9486544627"}
 {"gauge_id": "cwc_dharamtul_034_ubddib", "level_m": 49.07, "observed_at": "2026-11-28T08:00:00+05:30", "schema_version": 1, "source": "CWC FFS", "source_revision": "34b2a98b88802d96eb54c6ad52d85d69fcb955a3869552d140c424565b621567"}
 {"gauge_id": "cwc_dharamtul_034_ubddib", "level_m": 49.04, "observed_at": "2026-11-28T13:00:00+05:30", "schema_version": 1, "source": "CWC FFS", "source_revision": "34b2a98b88802d96eb54c6ad52d85d69fcb955a3869552d140c424565b621567"}
+{"gauge_id": "cwc_dharamtul_034_ubddib", "level_m": 48.94, "observed_at": "2026-11-30T08:00:00+05:30", "schema_version": 1, "source": "CWC FFS", "source_revision": "57fe1a854773dbe0ef7741ef11088534ec5317a9fde6cac2bdaeb36cd8151b38"}
+{"gauge_id": "cwc_dharamtul_034_ubddib", "level_m": 48.94, "observed_at": "2026-11-30T13:00:00+05:30", "schema_version": 1, "source": "CWC FFS", "source_revision": "57fe1a854773dbe0ef7741ef11088534ec5317a9fde6cac2bdaeb36cd8151b38"}
