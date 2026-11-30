@@ -646,3 +646,5 @@
 {"gauge_id": "cwc_gira_siyum_073_ubddib", "level_m": 418.31, "observed_at": "2026-11-21T13:00:00+05:30", "schema_version": 1, "source": "CWC FFS", "source_revision": "23ba153c25ca837a847e8318436481ec4c333917cc6cb436ca8b8184a7596dfc"}
 {"gauge_id": "cwc_gira_siyum_073_ubddib", "level_m": 418.32, "observed_at": "2026-11-23T08:00:00+05:30", "schema_version": 1, "source": "CWC FFS", "source_revision": "0efb4e2006f841402d3fa73e1fb5a1abb36a8dde2c6db1f96a122d44ad9a2e86"}
 {"gauge_id": "cwc_gira_siyum_073_ubddib", "level_m": 418.26, "observed_at": "2026-11-28T08:00:00+05:30", "schema_version": 1, "source": "CWC FFS", "source_revision": "1c42cf647c3132fd435d00e51752805ca5bfa495a59acecb49ac7fd7e224a1b4"}
+{"gauge_id": "cwc_gira_siyum_073_ubddib", "level_m": 418.22, "observed_at": "2026-11-30T08:00:00+05:30", "schema_version": 1, "source": "CWC FFS", "source_revision": "82e240502bf51947f46b494af455115f057ce386002ca5bb14f1ee42427354cb"}
+{"gauge_id": "cwc_gira_siyum_073_ubddib", "level_m": 418.22, "observed_at": "2026-11-30T14:00:00+05:30", "schema_version": 1, "source": "CWC FFS", "source_revision": "82e240502bf51947f46b494af455115f057ce386002ca5bb14f1ee42427354cb"}
