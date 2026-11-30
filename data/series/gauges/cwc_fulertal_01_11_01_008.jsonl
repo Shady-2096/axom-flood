@@ -2245,3 +2245,4 @@
 {"gauge_id": "cwc_fulertal_01_11_01_008", "level_m": 14.84, "observed_at": "2026-11-28T18:00:00+05:30", "schema_version": 1, "source": "CWC FFS", "source_revision": "606e6f6414616b52ff59647fd47de162869d866e2add9937012ba09f0bda0562"}
 {"gauge_id": "cwc_fulertal_01_11_01_008", "level_m": 14.75, "observed_at": "2026-11-29T13:00:00+05:30", "schema_version": 1, "source": "CWC FFS", "source_revision": "df396ff002350e20c22869f6a852724758c9f7969dcc7b2f00da6a8e2f829eb2"}
 {"gauge_id": "cwc_fulertal_01_11_01_008", "level_m": 14.74, "observed_at": "2026-11-29T18:00:00+05:30", "schema_version": 1, "source": "CWC FFS", "source_revision": "df396ff002350e20c22869f6a852724758c9f7969dcc7b2f00da6a8e2f829eb2"}
+{"gauge_id": "cwc_fulertal_01_11_01_008", "level_m": 14.7, "observed_at": "2026-11-30T08:00:00+05:30", "schema_version": 1, "source": "CWC FFS", "source_revision": "4f282f7f57004c7b0b1baa3d0a9460ee7e917faa437ad02ac76f6148dfad2136"}
