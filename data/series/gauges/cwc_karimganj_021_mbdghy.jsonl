@@ -2310,3 +2310,4 @@
 {"gauge_id": "cwc_karimganj_021_mbdghy", "level_m": 6.8, "observed_at": "2026-11-29T13:00:00+05:30", "schema_version": 1, "source": "CWC FFS", "source_revision": "df396ff002350e20c22869f6a852724758c9f7969dcc7b2f00da6a8e2f829eb2"}
 {"gauge_id": "cwc_karimganj_021_mbdghy", "level_m": 6.7, "observed_at": "2026-11-29T18:00:00+05:30", "schema_version": 1, "source": "CWC FFS", "source_revision": "df396ff002350e20c22869f6a852724758c9f7969dcc7b2f00da6a8e2f829eb2"}
 {"gauge_id": "cwc_karimganj_021_mbdghy", "level_m": 6.32, "observed_at": "2026-12-01T08:00:00+05:30", "schema_version": 1, "source": "CWC FFS", "source_revision": "9d3e8f4e879d8f86fcd4eb6d096707b08732cbec02cb6f2999c942495f88a891"}
+{"gauge_id": "cwc_karimganj_021_mbdghy", "level_m": 6.18, "observed_at": "2026-12-02T08:00:00+05:30", "schema_version": 1, "source": "CWC FFS", "source_revision": "5ac9a2bb65ef5dac23ea9e4db18d0cd51760adcbc77ec4c1f7b05398bc994bde"}

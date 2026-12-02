@@ -2289,3 +2289,5 @@
 {"gauge_id": "cwc_golokganj_008_lbdjpg", "level_m": 26.64, "observed_at": "2026-11-30T13:00:00+05:30", "schema_version": 1, "source": "CWC FFS", "source_revision": "d4c4f81c43db5404a0f2751c381b8da88fa21db507cc1eeec6decec9e96a729f"}
 {"gauge_id": "cwc_golokganj_008_lbdjpg", "level_m": 26.62, "observed_at": "2026-12-01T08:00:00+05:30", "schema_version": 1, "source": "CWC FFS", "source_revision": "a0964980732028c72b51f69128fdf7b9b3515eebb7c6c0a0b72e3da045707d5e"}
 {"gauge_id": "cwc_golokganj_008_lbdjpg", "level_m": 26.62, "observed_at": "2026-12-01T13:00:00+05:30", "schema_version": 1, "source": "CWC FFS", "source_revision": "a0964980732028c72b51f69128fdf7b9b3515eebb7c6c0a0b72e3da045707d5e"}
+{"gauge_id": "cwc_golokganj_008_lbdjpg", "level_m": 26.6, "observed_at": "2026-12-02T08:00:00+05:30", "schema_version": 1, "source": "CWC FFS", "source_revision": "5ac9a2bb65ef5dac23ea9e4db18d0cd51760adcbc77ec4c1f7b05398bc994bde"}
+{"gauge_id": "cwc_golokganj_008_lbdjpg", "level_m": 26.6, "observed_at": "2026-12-02T13:00:00+05:30", "schema_version": 1, "source": "CWC FFS", "source_revision": "5ac9a2bb65ef5dac23ea9e4db18d0cd51760adcbc77ec4c1f7b05398bc994bde"}
