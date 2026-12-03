@@ -2317,3 +2317,4 @@
 {"gauge_id": "cwc_numaligarh_024_ubddib", "level_m": 74.98, "observed_at": "2026-12-02T18:00:00+05:30", "schema_version": 1, "source": "CWC FFS", "source_revision": "2b3a46d936dfae87f1c991ebfb73709aac7c11b8a8867f6432c0b94afc54af9e"}
 {"gauge_id": "cwc_numaligarh_024_ubddib", "level_m": 74.95, "observed_at": "2026-12-03T08:00:00+05:30", "schema_version": 1, "source": "CWC FFS", "source_revision": "e124bf94489b6cdedaf5f7a067a5ecd5ef6598de3f84a32ebb0ae9584aea20a1"}
 {"gauge_id": "cwc_numaligarh_024_ubddib", "level_m": 74.96, "observed_at": "2026-12-03T13:00:00+05:30", "schema_version": 1, "source": "CWC FFS", "source_revision": "9e9f2bcbecd5a5f26cab3c53a2fd4a3acd177f15476318d054e37ac8a1aac008"}
+{"gauge_id": "cwc_numaligarh_024_ubddib", "level_m": 74.96, "observed_at": "2026-12-03T18:00:00+05:30", "schema_version": 1, "source": "CWC FFS", "source_revision": "52df21941a5347495e7a3dc58afe8084fba281c1aee4b16c7f4226356d941177"}
