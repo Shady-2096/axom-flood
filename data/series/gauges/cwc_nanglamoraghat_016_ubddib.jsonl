@@ -2319,3 +2319,4 @@
 {"gauge_id": "cwc_nanglamoraghat_016_ubddib", "level_m": 88.43, "observed_at": "2026-12-02T08:00:00+05:30", "schema_version": 1, "source": "CWC FFS", "source_revision": "6cc20426a4acb0a6cd97c6dc7c0c385a1c3ef580aeac143fab6c7903044941ef"}
 {"gauge_id": "cwc_nanglamoraghat_016_ubddib", "level_m": 88.43, "observed_at": "2026-12-02T13:00:00+05:30", "schema_version": 1, "source": "CWC FFS", "source_revision": "1da0de4386a1f8633dec45691dbcaaf3b6cffc282c4a1c9d674b61ee92e23c53"}
 {"gauge_id": "cwc_nanglamoraghat_016_ubddib", "level_m": 88.43, "observed_at": "2026-12-02T18:00:00+05:30", "schema_version": 1, "source": "CWC FFS", "source_revision": "2b3a46d936dfae87f1c991ebfb73709aac7c11b8a8867f6432c0b94afc54af9e"}
+{"gauge_id": "cwc_nanglamoraghat_016_ubddib", "level_m": 88.41, "observed_at": "2026-12-03T08:00:00+05:30", "schema_version": 1, "source": "CWC FFS", "source_revision": "e124bf94489b6cdedaf5f7a067a5ecd5ef6598de3f84a32ebb0ae9584aea20a1"}
