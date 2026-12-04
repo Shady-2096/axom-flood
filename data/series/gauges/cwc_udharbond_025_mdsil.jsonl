@@ -2171,3 +2171,4 @@
 {"gauge_id": "cwc_udharbond_025_mdsil", "level_m": 16.06, "observed_at": "2026-12-01T08:00:00+05:30", "schema_version": 1, "source": "CWC FFS", "source_revision": "9d3e8f4e879d8f86fcd4eb6d096707b08732cbec02cb6f2999c942495f88a891"}
 {"gauge_id": "cwc_udharbond_025_mdsil", "level_m": 16.05, "observed_at": "2026-12-02T08:00:00+05:30", "schema_version": 1, "source": "CWC FFS", "source_revision": "ef7bff7f2b8c77cdb80d6a0a565bef717b9e818a0f902e13907865cd33a162fd"}
 {"gauge_id": "cwc_udharbond_025_mdsil", "level_m": 16.05, "observed_at": "2026-12-02T13:00:00+05:30", "schema_version": 1, "source": "CWC FFS", "source_revision": "ef7bff7f2b8c77cdb80d6a0a565bef717b9e818a0f902e13907865cd33a162fd"}
+{"gauge_id": "cwc_udharbond_025_mdsil", "level_m": 16.04, "observed_at": "2026-12-04T08:00:00+05:30", "schema_version": 1, "source": "CWC FFS", "source_revision": "70d169336c3484178ac90596acd2a2528c472ffd7ea4e34d16a8319ece5ff4e4"}

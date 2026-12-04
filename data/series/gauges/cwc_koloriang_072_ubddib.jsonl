@@ -671,3 +671,4 @@
 {"gauge_id": "cwc_koloriang_072_ubddib", "level_m": 759.77, "observed_at": "2026-12-03T08:00:00+05:30", "schema_version": 1, "source": "CWC FFS", "source_revision": "e124bf94489b6cdedaf5f7a067a5ecd5ef6598de3f84a32ebb0ae9584aea20a1"}
 {"gauge_id": "cwc_koloriang_072_ubddib", "level_m": 759.0, "observed_at": "2026-12-03T13:00:00+05:30", "schema_version": 1, "source": "CWC FFS", "source_revision": "52df21941a5347495e7a3dc58afe8084fba281c1aee4b16c7f4226356d941177"}
 {"gauge_id": "cwc_koloriang_072_ubddib", "level_m": 759.0, "observed_at": "2026-12-03T18:00:00+05:30", "schema_version": 1, "source": "CWC FFS", "source_revision": "52df21941a5347495e7a3dc58afe8084fba281c1aee4b16c7f4226356d941177"}
+{"gauge_id": "cwc_koloriang_072_ubddib", "level_m": 759.02, "observed_at": "2026-12-04T08:00:00+05:30", "schema_version": 1, "source": "CWC FFS", "source_revision": "70d169336c3484178ac90596acd2a2528c472ffd7ea4e34d16a8319ece5ff4e4"}
