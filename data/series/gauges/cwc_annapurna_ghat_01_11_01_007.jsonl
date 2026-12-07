@@ -2320,3 +2320,4 @@
 {"gauge_id": "cwc_annapurna_ghat_01_11_01_007", "level_m": 10.13, "observed_at": "2026-12-05T08:00:00+05:30", "schema_version": 1, "source": "CWC FFS", "source_revision": "fa7aa3dd19a2d4a4e844e7f00824a157aeadeb5006d4598918e54e6dbb5dcf49"}
 {"gauge_id": "cwc_annapurna_ghat_01_11_01_007", "level_m": 10.1, "observed_at": "2026-12-06T08:00:00+05:30", "schema_version": 1, "source": "CWC FFS", "source_revision": "6be0f0aa2c250be509dad67e862dbb39f6eb3ccd9926c1cabe0538c8dd149276"}
 {"gauge_id": "cwc_annapurna_ghat_01_11_01_007", "level_m": 10.06, "observed_at": "2026-12-07T08:00:00+05:30", "schema_version": 1, "source": "CWC FFS", "source_revision": "9e04833e6e87afea789799f78a5532ec4c248f7f4ba793d28eabcc798072ada3"}
+{"gauge_id": "cwc_annapurna_ghat_01_11_01_007", "level_m": 10.06, "observed_at": "2026-12-07T13:00:00+05:30", "schema_version": 1, "source": "CWC FFS", "source_revision": "2a835d8bcce101e4f0fcd5b49436f833b1b1274eab0863c0e08dd5d8da7a3aeb"}
