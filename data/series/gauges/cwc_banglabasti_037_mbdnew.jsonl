@@ -52,3 +52,5 @@
 {"gauge_id": "cwc_banglabasti_037_mbdnew", "level_m": 53.98, "observed_at": "2026-12-04T13:00:00+05:30", "schema_version": 1, "source": "CWC FFS", "source_revision": "4d38bd19919197a906ad8de3e62bc5d2005d94694790bb81dad2dde23f862eef"}
 {"gauge_id": "cwc_banglabasti_037_mbdnew", "level_m": 53.95, "observed_at": "2026-12-05T08:00:00+05:30", "schema_version": 1, "source": "CWC FFS", "source_revision": "b4fb12435fb13f9f6d6f6dd3d052b313bcc9042da6909fa246628df59c79764c"}
 {"gauge_id": "cwc_banglabasti_037_mbdnew", "level_m": 53.95, "observed_at": "2026-12-05T13:00:00+05:30", "schema_version": 1, "source": "CWC FFS", "source_revision": "b4fb12435fb13f9f6d6f6dd3d052b313bcc9042da6909fa246628df59c79764c"}
+{"gauge_id": "cwc_banglabasti_037_mbdnew", "level_m": 53.85, "observed_at": "2026-12-07T08:00:00+05:30", "schema_version": 1, "source": "CWC FFS", "source_revision": "0d11c1cf4fdb9b80ca84b03d1c0927487c2267ebe1b7267a33f1c009b894a96c"}
+{"gauge_id": "cwc_banglabasti_037_mbdnew", "level_m": 53.85, "observed_at": "2026-12-07T13:00:00+05:30", "schema_version": 1, "source": "CWC FFS", "source_revision": "0d11c1cf4fdb9b80ca84b03d1c0927487c2267ebe1b7267a33f1c009b894a96c"}
