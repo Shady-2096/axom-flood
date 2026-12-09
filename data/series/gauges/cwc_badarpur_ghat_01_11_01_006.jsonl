@@ -2334,3 +2334,4 @@
 {"gauge_id": "cwc_badarpur_ghat_01_11_01_006", "level_m": 7.42, "observed_at": "2026-12-08T08:00:00+05:30", "schema_version": 1, "source": "CWC FFS", "source_revision": "a601d99a4dadc85e6bbecfec0823cc5b7b00e11cc1bdbde692aad5c0a926d4c8"}
 {"gauge_id": "cwc_badarpur_ghat_01_11_01_006", "level_m": 7.41, "observed_at": "2026-12-08T13:00:00+05:30", "schema_version": 1, "source": "CWC FFS", "source_revision": "f74b46db940b37f083c8e15b4ba962bc4911d2640cc2099af5cc9ea68346f94a"}
 {"gauge_id": "cwc_badarpur_ghat_01_11_01_006", "level_m": 7.7, "observed_at": "2026-12-08T18:00:00+05:30", "schema_version": 1, "source": "CWC FFS", "source_revision": "f2e801dab8cc7161ce16d6d5b0f764aea156b00fbdda3118a3112ca0f7f67921"}
+{"gauge_id": "cwc_badarpur_ghat_01_11_01_006", "level_m": 7.4, "observed_at": "2026-12-09T08:00:00+05:30", "schema_version": 1, "source": "CWC FFS", "source_revision": "cd5cad52e7e8432080fce5811cfc717b61e473a4de4141a1f7561b58ec08ace7"}
