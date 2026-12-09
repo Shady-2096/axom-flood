@@ -2123,3 +2123,4 @@
 {"gauge_id": "cwc_baladoba_046_lbdjpg", "level_m": 24.94, "observed_at": "2026-12-08T08:00:00+05:30", "schema_version": 1, "source": "CWC FFS", "source_revision": "f74b46db940b37f083c8e15b4ba962bc4911d2640cc2099af5cc9ea68346f94a"}
 {"gauge_id": "cwc_baladoba_046_lbdjpg", "level_m": 24.94, "observed_at": "2026-12-08T13:00:00+05:30", "schema_version": 1, "source": "CWC FFS", "source_revision": "f74b46db940b37f083c8e15b4ba962bc4911d2640cc2099af5cc9ea68346f94a"}
 {"gauge_id": "cwc_baladoba_046_lbdjpg", "level_m": 24.93, "observed_at": "2026-12-09T08:00:00+05:30", "schema_version": 1, "source": "CWC FFS", "source_revision": "cd5cad52e7e8432080fce5811cfc717b61e473a4de4141a1f7561b58ec08ace7"}
+{"gauge_id": "cwc_baladoba_046_lbdjpg", "level_m": 24.93, "observed_at": "2026-12-09T13:00:00+05:30", "schema_version": 1, "source": "CWC FFS", "source_revision": "d800414a5d475c7bc90b2a8ecc3fa946737b8727763ba7792b77f67cd8e433d2"}
