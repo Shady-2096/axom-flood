@@ -57,3 +57,5 @@
 {"gauge_id": "cwc_polaguri_055_mbdnew", "level_m": 53.54, "observed_at": "2026-12-08T13:00:00+05:30", "schema_version": 1, "source": "CWC FFS", "source_revision": "f0b26797ce50b31d2b9448995bb0c9d11252c20787381584307ac0f293df3185"}
 {"gauge_id": "cwc_polaguri_055_mbdnew", "level_m": 53.51, "observed_at": "2026-12-09T08:00:00+05:30", "schema_version": 1, "source": "CWC FFS", "source_revision": "ed0d1e218573b560d0b7c2db47a7cf2fff4c8226f0c89e1bc7c9df4b76de8cef"}
 {"gauge_id": "cwc_polaguri_055_mbdnew", "level_m": 53.5, "observed_at": "2026-12-09T13:00:00+05:30", "schema_version": 1, "source": "CWC FFS", "source_revision": "ed0d1e218573b560d0b7c2db47a7cf2fff4c8226f0c89e1bc7c9df4b76de8cef"}
+{"gauge_id": "cwc_polaguri_055_mbdnew", "level_m": 53.47, "observed_at": "2026-12-10T08:00:00+05:30", "schema_version": 1, "source": "CWC FFS", "source_revision": "d1150b367e5e4a816837bc89667db962301cd5bf71eefa8dec19b2b8d134bde7"}
+{"gauge_id": "cwc_polaguri_055_mbdnew", "level_m": 53.47, "observed_at": "2026-12-10T13:00:00+05:30", "schema_version": 1, "source": "CWC FFS", "source_revision": "d1150b367e5e4a816837bc89667db962301cd5bf71eefa8dec19b2b8d134bde7"}
