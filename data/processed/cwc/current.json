@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-10T12:17:43.984271+05:30",
+  "generated_at": "2026-12-10T14:17:36.586614+05:30",
   "record": "cwc_snapshot_pointer",
-  "revision_id": "54d2f7125988dcef62d117d9e889412c4a0422f3fa1a43a7ebf8e84a97af59e7",
+  "revision_id": "d0d28e09bfc5670e28158281590c3ec8fd7c5de47a7b60bfbc0c8ee2f3941604",
   "schema_version": 1,
-  "snapshot_url": "data/processed/cwc/54d2f7125988dcef62d117d9e889412c4a0422f3fa1a43a7ebf8e84a97af59e7.json",
-  "source_revision": "b641b12752d725c2ac455f88a0a956a238bdedad2b4ebb6d54183d8c8d331ebe",
+  "snapshot_url": "data/processed/cwc/d0d28e09bfc5670e28158281590c3ec8fd7c5de47a7b60bfbc0c8ee2f3941604.json",
+  "source_revision": "f15e6fb527200f796c0b7434b4c82c8552ba4969152e1e4d35a9f3d93bc428c1",
   "totals": {
     "stations": 167,
-    "stations_current": 88,
-    "stations_with_no_data": 79
+    "stations_current": 57,
+    "stations_with_no_data": 110
   }
 }

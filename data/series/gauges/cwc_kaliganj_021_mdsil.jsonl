@@ -2203,3 +2203,4 @@
 {"gauge_id": "cwc_kaliganj_021_mdsil", "level_m": 8.94, "observed_at": "2026-12-08T08:00:00+05:30", "schema_version": 1, "source": "CWC FFS", "source_revision": "1f2f4fd995801529f5c4d20134c5fd416cb544cc0e8d4ebb7bf1d36699d62d2a"}
 {"gauge_id": "cwc_kaliganj_021_mdsil", "level_m": 8.96, "observed_at": "2026-12-09T08:00:00+05:30", "schema_version": 1, "source": "CWC FFS", "source_revision": "cd5cad52e7e8432080fce5811cfc717b61e473a4de4141a1f7561b58ec08ace7"}
 {"gauge_id": "cwc_kaliganj_021_mdsil", "level_m": 8.96, "observed_at": "2026-12-10T08:00:00+05:30", "schema_version": 1, "source": "CWC FFS", "source_revision": "b641b12752d725c2ac455f88a0a956a238bdedad2b4ebb6d54183d8c8d331ebe"}
+{"gauge_id": "cwc_kaliganj_021_mdsil", "level_m": 8.96, "observed_at": "2026-12-10T13:00:00+05:30", "schema_version": 1, "source": "CWC FFS", "source_revision": "f15e6fb527200f796c0b7434b4c82c8552ba4969152e1e4d35a9f3d93bc428c1"}
