@@ -59,3 +59,5 @@
 {"gauge_id": "cwc_gahampai_061_mbdnew", "level_m": 67.17, "observed_at": "2026-12-09T13:00:00+05:30", "schema_version": 1, "source": "CWC FFS", "source_revision": "ed0d1e218573b560d0b7c2db47a7cf2fff4c8226f0c89e1bc7c9df4b76de8cef"}
 {"gauge_id": "cwc_gahampai_061_mbdnew", "level_m": 67.17, "observed_at": "2026-12-10T08:00:00+05:30", "schema_version": 1, "source": "CWC FFS", "source_revision": "d1150b367e5e4a816837bc89667db962301cd5bf71eefa8dec19b2b8d134bde7"}
 {"gauge_id": "cwc_gahampai_061_mbdnew", "level_m": 67.17, "observed_at": "2026-12-10T13:00:00+05:30", "schema_version": 1, "source": "CWC FFS", "source_revision": "d1150b367e5e4a816837bc89667db962301cd5bf71eefa8dec19b2b8d134bde7"}
+{"gauge_id": "cwc_gahampai_061_mbdnew", "level_m": 67.17, "observed_at": "2026-12-11T08:00:00+05:30", "schema_version": 1, "source": "CWC FFS", "source_revision": "963269ecf338c3f458b373ec5e55d3018e854377c378b1087eda43cefb014073"}
+{"gauge_id": "cwc_gahampai_061_mbdnew", "level_m": 67.17, "observed_at": "2026-12-11T13:00:00+05:30", "schema_version": 1, "source": "CWC FFS", "source_revision": "963269ecf338c3f458b373ec5e55d3018e854377c378b1087eda43cefb014073"}
