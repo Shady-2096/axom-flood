@@ -2328,3 +2328,4 @@
 {"gauge_id": "cwc_puthimari_nh_rd_xing_006_mbdghy", "level_m": 48.93, "observed_at": "2026-12-15T13:00:00+05:30", "schema_version": 1, "source": "CWC FFS", "source_revision": "758432d155fe61a7074fb628888a3498ad60e7d90f45e482ca58ad7ffd2fd296"}
 {"gauge_id": "cwc_puthimari_nh_rd_xing_006_mbdghy", "level_m": 48.96, "observed_at": "2026-12-16T08:00:00+05:30", "schema_version": 1, "source": "CWC FFS", "source_revision": "5680d869b6222788087ffda1420f123971bb71177f64c32962a538720487441c"}
 {"gauge_id": "cwc_puthimari_nh_rd_xing_006_mbdghy", "level_m": 48.96, "observed_at": "2026-12-16T13:00:00+05:30", "schema_version": 1, "source": "CWC FFS", "source_revision": "5680d869b6222788087ffda1420f123971bb71177f64c32962a538720487441c"}
+{"gauge_id": "cwc_puthimari_nh_rd_xing_006_mbdghy", "level_m": 48.96, "observed_at": "2026-12-17T08:00:00+05:30", "schema_version": 1, "source": "CWC FFS", "source_revision": "084a6c7c86e100def0134cd5162c1c65589e42b3f6a89d536cea44c9dcfe4b38"}
