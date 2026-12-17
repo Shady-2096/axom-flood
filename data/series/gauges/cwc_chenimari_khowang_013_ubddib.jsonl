@@ -2337,3 +2337,4 @@
 {"gauge_id": "cwc_chenimari_khowang_013_ubddib", "level_m": 96.69, "observed_at": "2026-12-15T08:00:00+05:30", "schema_version": 1, "source": "CWC FFS", "source_revision": "e786c7a844290b18a41af2764db0256fc60e213675b4a09962be33abb2a218f3"}
 {"gauge_id": "cwc_chenimari_khowang_013_ubddib", "level_m": 96.68, "observed_at": "2026-12-16T08:00:00+05:30", "schema_version": 1, "source": "CWC FFS", "source_revision": "d6d7491e097502e851244d4f505ba801043c33da04b754f7380cb3380124875e"}
 {"gauge_id": "cwc_chenimari_khowang_013_ubddib", "level_m": 96.68, "observed_at": "2026-12-16T13:00:00+05:30", "schema_version": 1, "source": "CWC FFS", "source_revision": "a41486cdac493a1184851965836fbe3bbfdbc8c424df8523bbad63cadca632bf"}
+{"gauge_id": "cwc_chenimari_khowang_013_ubddib", "level_m": 96.7, "observed_at": "2026-12-17T08:00:00+05:30", "schema_version": 1, "source": "CWC FFS", "source_revision": "90967399b77fb28de5ca266bdc7f9a500d93886ac98f300641dfd70d577fa37e"}
