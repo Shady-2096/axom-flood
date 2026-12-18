@@ -2166,3 +2166,5 @@
 {"gauge_id": "cwc_sonapur_bka00d7", "level_m": 50.01, "observed_at": "2026-12-16T08:00:00+05:30", "schema_version": 1, "source": "CWC FFS", "source_revision": "5680d869b6222788087ffda1420f123971bb71177f64c32962a538720487441c"}
 {"gauge_id": "cwc_sonapur_bka00d7", "level_m": 49.89, "observed_at": "2026-12-16T13:00:00+05:30", "schema_version": 1, "source": "CWC FFS", "source_revision": "5680d869b6222788087ffda1420f123971bb71177f64c32962a538720487441c"}
 {"gauge_id": "cwc_sonapur_bka00d7", "level_m": 49.98, "observed_at": "2026-12-17T08:00:00+05:30", "schema_version": 1, "source": "CWC FFS", "source_revision": "65407fbfbd4010a450030828fa1df7a9dda2aa394f69085c4130de74c7482dc5"}
+{"gauge_id": "cwc_sonapur_bka00d7", "level_m": 49.95, "observed_at": "2026-12-18T08:00:00+05:30", "schema_version": 1, "source": "CWC FFS", "source_revision": "c648de815f206796c937758b553e13bafcb920dfc7e5b63ab1cfdb31ccaa9cfa"}
+{"gauge_id": "cwc_sonapur_bka00d7", "level_m": 49.9, "observed_at": "2026-12-18T13:00:00+05:30", "schema_version": 1, "source": "CWC FFS", "source_revision": "c648de815f206796c937758b553e13bafcb920dfc7e5b63ab1cfdb31ccaa9cfa"}
