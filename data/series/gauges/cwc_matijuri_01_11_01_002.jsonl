@@ -2354,3 +2354,5 @@
 {"gauge_id": "cwc_matijuri_01_11_01_002", "level_m": 12.29, "observed_at": "2026-12-19T18:00:00+05:30", "schema_version": 1, "source": "CWC FFS", "source_revision": "e66ea46dfe7fb05d5bb31b1f60529a299151939515d35d547db1a61acd6f7e9c"}
 {"gauge_id": "cwc_matijuri_01_11_01_002", "level_m": 12.29, "observed_at": "2026-12-21T08:00:00+05:30", "schema_version": 1, "source": "CWC FFS", "source_revision": "9da924a3421f4af715ebcb8039f2f7faf6f4aa1da743422846f27bdb3c9e39ba"}
 {"gauge_id": "cwc_matijuri_01_11_01_002", "level_m": 12.2, "observed_at": "2026-12-22T08:00:00+05:30", "schema_version": 1, "source": "CWC FFS", "source_revision": "d3017a5c19a5f4bc59b193cec3a50e3948ade11483a58bfebafc28ff4ad24649"}
+{"gauge_id": "cwc_matijuri_01_11_01_002", "level_m": 12.19, "observed_at": "2026-12-23T13:00:00+05:30", "schema_version": 1, "source": "CWC FFS", "source_revision": "048a282097e84ac160f68e0b40a2b48c1789c96314505c7f67b0f67edb9248f6"}
+{"gauge_id": "cwc_matijuri_01_11_01_002", "level_m": 12.19, "observed_at": "2026-12-23T18:00:00+05:30", "schema_version": 1, "source": "CWC FFS", "source_revision": "048a282097e84ac160f68e0b40a2b48c1789c96314505c7f67b0f67edb9248f6"}
