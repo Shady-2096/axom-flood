@@ -1948,3 +1948,4 @@
 {"gauge_id": "cwc_borkhola_016_mdsil", "level_m": 11.28, "observed_at": "2026-12-19T08:00:00+05:30", "schema_version": 1, "source": "CWC FFS", "source_revision": "2990efd087b867c7055579ac0a5a2e95c4559c85ab40851803f6b1f831379b1f"}
 {"gauge_id": "cwc_borkhola_016_mdsil", "level_m": 11.28, "observed_at": "2026-12-21T08:00:00+05:30", "schema_version": 1, "source": "CWC FFS", "source_revision": "0e7c77f4b0e7e203c892cb7251e623eccf6b71601933929ee33ad2d1a95375e0"}
 {"gauge_id": "cwc_borkhola_016_mdsil", "level_m": 11.28, "observed_at": "2026-12-22T08:00:00+05:30", "schema_version": 1, "source": "CWC FFS", "source_revision": "d3017a5c19a5f4bc59b193cec3a50e3948ade11483a58bfebafc28ff4ad24649"}
+{"gauge_id": "cwc_borkhola_016_mdsil", "level_m": 11.27, "observed_at": "2026-12-23T08:00:00+05:30", "schema_version": 1, "source": "CWC FFS", "source_revision": "a69acf9c57ced4e4e1a8007d97c10e1e851baec38b7997a002957333d4141265"}
