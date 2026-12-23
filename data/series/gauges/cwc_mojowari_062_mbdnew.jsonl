@@ -76,3 +76,5 @@
 {"gauge_id": "cwc_mojowari_062_mbdnew", "level_m": 105.27, "observed_at": "2026-12-21T13:00:00+05:30", "schema_version": 1, "source": "CWC FFS", "source_revision": "649aeb6b0c668c199c4798c947a461e5f50a9cb9799eb933a3dba66ee031dcf6"}
 {"gauge_id": "cwc_mojowari_062_mbdnew", "level_m": 105.27, "observed_at": "2026-12-22T08:00:00+05:30", "schema_version": 1, "source": "CWC FFS", "source_revision": "663e1c7180da1380be4068affc05253d82b87a002c724ff9a4cb928d3c331cb7"}
 {"gauge_id": "cwc_mojowari_062_mbdnew", "level_m": 105.27, "observed_at": "2026-12-22T13:00:00+05:30", "schema_version": 1, "source": "CWC FFS", "source_revision": "663e1c7180da1380be4068affc05253d82b87a002c724ff9a4cb928d3c331cb7"}
+{"gauge_id": "cwc_mojowari_062_mbdnew", "level_m": 105.27, "observed_at": "2026-12-23T08:00:00+05:30", "schema_version": 1, "source": "CWC FFS", "source_revision": "6dfab97c72d1a15376ac9e2dd8c1e44598eb22c2c88bbbc826c774daa04adeaa"}
+{"gauge_id": "cwc_mojowari_062_mbdnew", "level_m": 105.26, "observed_at": "2026-12-23T13:00:00+05:30", "schema_version": 1, "source": "CWC FFS", "source_revision": "6dfab97c72d1a15376ac9e2dd8c1e44598eb22c2c88bbbc826c774daa04adeaa"}
