@@ -796,3 +796,4 @@
 {"gauge_id": "cwc_fakirabazar_01_11_03_001", "level_m": 11.23, "observed_at": "2026-12-18T08:00:00+05:30", "schema_version": 1, "source": "CWC FFS", "source_revision": "c648de815f206796c937758b553e13bafcb920dfc7e5b63ab1cfdb31ccaa9cfa"}
 {"gauge_id": "cwc_fakirabazar_01_11_03_001", "level_m": 11.13, "observed_at": "2026-12-21T08:00:00+05:30", "schema_version": 1, "source": "CWC FFS", "source_revision": "b7a0756333b99c0f190534763cc0ad9aab3b88d91c9434e949561951ef65c3cd"}
 {"gauge_id": "cwc_fakirabazar_01_11_03_001", "level_m": 11.12, "observed_at": "2026-12-21T13:00:00+05:30", "schema_version": 1, "source": "CWC FFS", "source_revision": "b7a0756333b99c0f190534763cc0ad9aab3b88d91c9434e949561951ef65c3cd"}
+{"gauge_id": "cwc_fakirabazar_01_11_03_001", "level_m": 11.18, "observed_at": "2026-12-23T08:00:00+05:30", "schema_version": 1, "source": "CWC FFS", "source_revision": "fff69987c4c466cb3a6e496f912903556729dfa783dc903861e8b1a4897c7956"}

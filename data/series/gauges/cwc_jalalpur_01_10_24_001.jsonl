@@ -664,3 +664,4 @@
 {"gauge_id": "cwc_jalalpur_01_10_24_001", "level_m": 11.96, "observed_at": "2026-12-19T08:00:00+05:30", "schema_version": 1, "source": "CWC FFS", "source_revision": "2990efd087b867c7055579ac0a5a2e95c4559c85ab40851803f6b1f831379b1f"}
 {"gauge_id": "cwc_jalalpur_01_10_24_001", "level_m": 11.95, "observed_at": "2026-12-21T08:00:00+05:30", "schema_version": 1, "source": "CWC FFS", "source_revision": "0e7c77f4b0e7e203c892cb7251e623eccf6b71601933929ee33ad2d1a95375e0"}
 {"gauge_id": "cwc_jalalpur_01_10_24_001", "level_m": 11.95, "observed_at": "2026-12-22T08:00:00+05:30", "schema_version": 1, "source": "CWC FFS", "source_revision": "62a2493dee641d1b186b21317ed57acd6e3e05d44ccaba73bde7a5a1f9554ba7"}
+{"gauge_id": "cwc_jalalpur_01_10_24_001", "level_m": 11.95, "observed_at": "2026-12-23T08:00:00+05:30", "schema_version": 1, "source": "CWC FFS", "source_revision": "fff69987c4c466cb3a6e496f912903556729dfa783dc903861e8b1a4897c7956"}
