@@ -538,3 +538,4 @@
 {"gauge_id": "cwc_murga_bridge_002neid3", "level_m": 2133.88, "observed_at": "2026-12-18T08:00:00+05:30", "schema_version": 1, "source": "CWC FFS", "source_revision": "c648de815f206796c937758b553e13bafcb920dfc7e5b63ab1cfdb31ccaa9cfa"}
 {"gauge_id": "cwc_murga_bridge_002neid3", "level_m": 2133.87, "observed_at": "2026-12-18T13:00:00+05:30", "schema_version": 1, "source": "CWC FFS", "source_revision": "c648de815f206796c937758b553e13bafcb920dfc7e5b63ab1cfdb31ccaa9cfa"}
 {"gauge_id": "cwc_murga_bridge_002neid3", "level_m": 2133.87, "observed_at": "2026-12-19T08:00:00+05:30", "schema_version": 1, "source": "CWC FFS", "source_revision": "2990efd087b867c7055579ac0a5a2e95c4559c85ab40851803f6b1f831379b1f"}
+{"gauge_id": "cwc_murga_bridge_002neid3", "level_m": 2133.86, "observed_at": "2026-12-24T08:00:00+05:30", "schema_version": 1, "source": "CWC FFS", "source_revision": "6fc90413f0c28eb35a5960c377371275b825a95fe15f29b932cf2a1ceb1d0329"}
