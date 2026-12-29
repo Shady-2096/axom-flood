@@ -2127,3 +2127,4 @@
 {"gauge_id": "cwc_tulargram_007_mdsil", "level_m": 13.64, "observed_at": "2026-12-07T08:00:00+05:30", "schema_version": 1, "source": "CWC FFS", "source_revision": "68abb768360fbad90805df8a646fe6b4e9a7cc12e0cb34f5f887b887e43bcc1f"}
 {"gauge_id": "cwc_tulargram_007_mdsil", "level_m": 13.91, "observed_at": "2026-12-23T08:00:00+05:30", "schema_version": 1, "source": "CWC FFS", "source_revision": "fff69987c4c466cb3a6e496f912903556729dfa783dc903861e8b1a4897c7956"}
 {"gauge_id": "cwc_tulargram_007_mdsil", "level_m": 13.85, "observed_at": "2026-12-28T08:00:00+05:30", "schema_version": 1, "source": "CWC FFS", "source_revision": "e825233ceba9143b7f4417bc53e5a53441c94f7d1ac0eadc53eef7e2837133cb"}
+{"gauge_id": "cwc_tulargram_007_mdsil", "level_m": 13.79, "observed_at": "2026-12-29T08:00:00+05:30", "schema_version": 1, "source": "CWC FFS", "source_revision": "a5a06bedb64551f61e504fa9470d44a07f1470d678e5d8810755d6dc886141ab"}
