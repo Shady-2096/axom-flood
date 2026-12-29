@@ -2088,3 +2088,4 @@
 {"gauge_id": "cwc_muhammedpur_017_mdsil", "level_m": 16.35, "observed_at": "2026-12-26T08:00:00+05:30", "schema_version": 1, "source": "CWC FFS", "source_revision": "b53f1073cce1935700c1be34e522fc5a4e766ba8ef4d7f980d8f8e6658faaca8"}
 {"gauge_id": "cwc_muhammedpur_017_mdsil", "level_m": 16.32, "observed_at": "2026-12-28T08:00:00+05:30", "schema_version": 1, "source": "CWC FFS", "source_revision": "e1e97f1667ba1f6211f07305bd862fe2ce50e2cd9c384e003001c88ba1df1f5d"}
 {"gauge_id": "cwc_muhammedpur_017_mdsil", "level_m": 16.3, "observed_at": "2026-12-29T08:00:00+05:30", "schema_version": 1, "source": "CWC FFS", "source_revision": "a5a06bedb64551f61e504fa9470d44a07f1470d678e5d8810755d6dc886141ab"}
+{"gauge_id": "cwc_muhammedpur_017_mdsil", "level_m": 16.3, "observed_at": "2026-12-29T13:00:00+05:30", "schema_version": 1, "source": "CWC FFS", "source_revision": "97c9f9c643cddfa4c895bf913fb426b2e0ea1ff75cfcf68b86a41735e2594bcc"}
