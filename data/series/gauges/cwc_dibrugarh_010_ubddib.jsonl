@@ -2349,3 +2349,4 @@
 {"gauge_id": "cwc_dibrugarh_010_ubddib", "level_m": 102.45, "observed_at": "2026-12-31T08:00:00+05:30", "schema_version": 1, "source": "CWC FFS", "source_revision": "9fabdba22f8b823e0dc9ae0883bc5e294c82dd402dd5f70829605049fc4d3a39"}
 {"gauge_id": "cwc_dibrugarh_010_ubddib", "level_m": 102.5, "observed_at": "2027-01-01T08:00:00+05:30", "schema_version": 1, "source": "CWC FFS", "source_revision": "f3c68d9900e62bd59fac31de2fc52ac48a2695adc5844e7ed1c60e99fbdbf069"}
 {"gauge_id": "cwc_dibrugarh_010_ubddib", "level_m": 102.44, "observed_at": "2027-01-02T08:00:00+05:30", "schema_version": 1, "source": "CWC FFS", "source_revision": "2c7ae587b8762e2630c4aa682e23f167bd4bcf7877cb3d9690b946d8a5eb1e80"}
+{"gauge_id": "cwc_dibrugarh_010_ubddib", "level_m": 102.44, "observed_at": "2027-01-02T13:00:00+05:30", "schema_version": 1, "source": "CWC FFS", "source_revision": "34a90852f480217991a3bf4d95c0fb27234c111c8494b73462954943d34e1f88"}
